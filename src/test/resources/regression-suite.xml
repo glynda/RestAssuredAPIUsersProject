@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ReqRes Regression Suite" verbose="1" parallel="classes" thread-count="5">
+    <test name="User API regression tests">
+        <classes>
+            <class name="restassuredapi.CreateUser"/>
+            <class name="restassuredapi.DeleteUser"/>
+            <class name="restassuredapi.GetAllUsers"/>
+            <class name="restassuredapi.GetSingleUser"/>
+            <class name="restassuredapi.UpdateUser"/>
+        </classes>
+    </test>
+</suite>
